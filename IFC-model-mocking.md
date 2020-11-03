@@ -1,4 +1,3 @@
-# IFC model mocking
 ## IfcStore extensions
 
 Create new instances by ```IfcStore``` extension:
